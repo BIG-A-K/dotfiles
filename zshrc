@@ -139,6 +139,8 @@ fi
 if [ -e /opt/homebrew/share/zsh-completions ]; then
   fpath=(/opt/homebrew/share/zsh-completions $fpath)
 fi
+## 自作・ツール付属の補完（rex など）
+fpath=(~/.zsh/completions $fpath)
 autoload -Uz compinit
 compinit -u
 ## 補完で小文字でも大文字にマッチさせる
